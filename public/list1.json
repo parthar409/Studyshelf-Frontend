@@ -1,0 +1,662 @@
+[
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab392"
+    },
+    "id": 1,
+    "name": "Beginning C++ Programming",
+    "title": "A Practical Guide for New Programmers",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1uW2VFd8_k6pMByh7LFJENbBkFlSQPFAM/view?usp=sharing",
+    "image": "https://raw.githubusercontent.com/Bayezidemon/book/refs/heads/main/Academic/Beginning%20C%2B%2B%20Programming.webp"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab393"
+    },
+    "id": 2,
+    "name": "Cracking the Coding Interview",
+    "title": "The Complete Technical Interview Handbook",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1WP5KSxvR8oYf3JRuCPDwUVpDKRZeO3Pp/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Cracking%20the%20Coding%20Interview.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab394"
+    },
+    "id": 3,
+    "name": "Database System Concepts",
+    "title": "Fundamentals of Modern Data Management",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1s73OzQqGJnFcYvi0JYhXWkOhnuzZ9Lxe/view?usp=sharing",
+    "image": "https://raw.githubusercontent.com/Bayezidemon/book/refs/heads/main/Academic/Database%20System%20Concepts.webp"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab395"
+    },
+    "id": 4,
+    "name": "Fluent Python",
+    "title": "Mastering the Art of Python Programming",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1EyBDSajcBhPJLiZr3x_9GD1ioDqMVzuQ/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Fluent%20Python.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab396"
+    },
+    "id": 5,
+    "name": "Fullstack React",
+    "title": "The Complete Guide to React and Beyond",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1mL9i2Sj9dJXr2QQR-t7WiB_S2GE3RZJP/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Fullstack%20React.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab397"
+    },
+    "id": 6,
+    "name": "Introduction to Algorithms",
+    "title": "The Definitive Guide to Algorithmic Thinking",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/11DkBil4_DSF5_meqyQYAx_BCDMGFpqXp/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Introduction%20to%20Algorithms.png?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab398"
+    },
+    "id": 7,
+    "name": "Java How to Program",
+    "title": "Mastering Java Through Hands-On Learning",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1PJ88GR4l6mGEmHVp4HwKj2YrwjfMudzQ/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Java%20How%20to%20Program.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab399"
+    },
+    "id": 8,
+    "name": "JavaScript from Beginner to Professional",
+    "title": "Practical Skills for Real-World Development",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1CA8VLCWQ2ZCxETPMHpePDupEwcTpHX1q/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/JavaScript%20from%20Beginner%20to%20Professional.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab39a"
+    },
+    "id": 9,
+    "name": "Learning Python",
+    "title": "A Comprehensive Introduction to Python",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/12w3gea-VK2q31ecDyVFEBGnRmQn-H2tc/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Learning%20Python.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab39b"
+    },
+    "id": 10,
+    "name": "Operating System",
+    "title": "Principles, Concepts, and Practical Applications",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1SPu1NA8JPzI7gPvhcM7ekkf6Z3RQDSDv/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Operating%20System.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab39c"
+    },
+    "id": 11,
+    "name": "Practical Nextjs 14",
+    "title": "Building Modern Web Apps with React and Next.js",
+    "price": 0,
+    "category": "Academic",
+    "link": "https://drive.google.com/file/d/1nWARDjx_dIHVxyuVRU0FZaeeq7OZAZQr/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Practical%20Nextjs%2014.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab39d"
+    },
+    "id": 12,
+    "name": "মুনফ্লাওয়ার মার্ডার্স",
+    "title": "রহস্য, প্রতারণা এবং প্রতিশোধের গল্প",
+    "price": 0,
+    "category": "Adventure",
+    "link": "https://drive.google.com/file/d/1jTBjkQucPSPdhQCnWnMeBy42q0zW1M7E/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%20%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab39e"
+    },
+    "id": 13,
+    "name": "চাঁদের পাহাড়",
+    "title": "অজানার পথে শঙ্করের অভিযান",
+    "price": 327,
+    "category": "Adventure",
+    "link": "https://drive.google.com/file/d/1oBt8MP_pT6q-CR0bywy0TJdHEOcv98fp/view?usp=sharing",
+    "image": "https://raw.githubusercontent.com/Bayezidemon/book/refs/heads/main/Adventure/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C.webp"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab39f"
+    },
+    "id": 14,
+    "name": "গেম অব থ্রোনস -১ম খণ্ড",
+    "title": "বরফ ও অগ্নির সঙ্গীত: গেম অব থ্রোনস (প্রথম খণ্ড)",
+    "price": 0,
+    "category": "Adventure",
+    "link": "https://drive.google.com/file/d/1nCLdmUPEuY_lFCcmW7T-vVIwsMBCwOIk/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%97%E0%A7%87%E0%A6%AE%20%E0%A6%85%E0%A6%AC%20%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%B8%20-%E0%A7%A7%E0%A6%AE%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a0"
+    },
+    "id": 15,
+    "name": "গেম অব থ্রোনস -২য় খণ্ড",
+    "title": "বরফ ও অগ্নির সঙ্গীত: সংঘর্ষের নৃত্য (দ্বিতীয় খণ্ড)",
+    "price": 0,
+    "category": "Adventure",
+    "link": "https://drive.google.com/file/d/1HxyJj7SEB5cTYUblPAncjAPJFquztbfO/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%97%E0%A7%87%E0%A6%AE%20%E0%A6%85%E0%A6%AC%20%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%B8%20-%E0%A7%A8%E0%A7%9F%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a1"
+    },
+    "id": 16,
+    "name": "এ গেম অব থ্রোনস –শেষ খণ্ড",
+    "title": "বরফ ও অগ্নির সঙ্গীত: গেম অব থ্রোনস (শেষ খণ্ড)",
+    "price": 0,
+    "category": "Adventure",
+    "link": "https://drive.google.com/file/d/1uwSf2rGIhbGiefYiFFfW3h87O6TGqza-/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%8F%20%E0%A6%97%E0%A7%87%E0%A6%AE%20%E0%A6%85%E0%A6%AC%20%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%B8%20%E2%80%93%20%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a2"
+    },
+    "id": 17,
+    "name": "গোয়েন্দাপীঠ লালবাজার",
+    "title": "রহস্য ও তদন্ত: গোয়েন্দাপীঠ লালবাজার",
+    "price": 0,
+    "category": "Crime",
+    "link": "https://drive.google.com/file/d/1dEmxHMRiGPtDXUUcmXLbbSOetoz3UUaV/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Crime/Goyendapith%20Lalbazar.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a3"
+    },
+    "id": 18,
+    "name": "গুজরাট ফাইলস",
+    "title": "গুজরাট ফাইলস: এক অনুসন্ধানী প্রতিবেদনের অন্তরালে",
+    "price": 0,
+    "category": "Crime",
+    "link": "https://drive.google.com/file/d/1Lkpl5NaA-MvcDqQOWaSW92Sj4pQh9Tq9/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Crime/Gujarat%20Files.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a4"
+    },
+    "id": 19,
+    "name": "The Perfect Murder",
+    "title": "এক নিখুঁত হত্যার কাহিনি",
+    "price": 0,
+    "category": "Crime",
+    "link": "https://drive.google.com/file/d/1acApCbB-wlmzM2G7jIg0twvX1I3gu2P4/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Crime/The%20Perfect%20Murder.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a5"
+    },
+    "id": 20,
+    "name": "থ্রি ব্লাইন্ড মাইস",
+    "title": "অন্ধ ইঁদুরের শেষ রহস্যের অনুসন্ধান",
+    "price": 0,
+    "category": "Crime",
+    "link": "https://drive.google.com/file/d/1VQEPleo9hJShruvxrQ5vP3TcELOT68rK/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Crime/%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A6%BF%20%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%B8.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a6"
+    },
+    "id": 21,
+    "name": "দ্য ফোর্থ কে",
+    "title": "চতুর্থ অপরাধীর নেপথ্যের কাহিনি",
+    "price": 0,
+    "category": "Crime",
+    "link": "https://drive.google.com/file/d/15cTHn0YPUl-iaMbv1jpmlqveSII1vKiy/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Crime/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%95%E0%A7%87.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a7"
+    },
+    "id": 22,
+    "name": "Aj Chitrar Biye",
+    "title": "চিত্রার বিয়ের দিনকার গোপন কাহিনি",
+    "price": 0,
+    "category": "Drama",
+    "link": "https://drive.google.com/file/d/1ZPr6WG-DRdS_EluArE1JpseCE-RQPmJQ/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Drama/Aj%20Chitrar%20Biye.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a8"
+    },
+    "id": 23,
+    "name": "Sofed Durgo",
+    "title": "সাদা দুর্গে অদৃশ্য হত্যাকারী",
+    "price": 0,
+    "category": "Drama",
+    "link": "https://drive.google.com/file/d/1wLgdmHZwlIZXi9eAzUaz0XRUMN2bV8Ib/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Drama/Sofed%20Durgo.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3a9"
+    },
+    "id": 24,
+    "name": "উজানে মৃত্যু",
+    "title": "মৃত্যুর স্রোতে উজান অভিযান",
+    "price": 0,
+    "category": "Drama",
+    "link": "https://drive.google.com/file/d/1zj3zCy7qdmLQs5MuxVXOYNDm5pK-eplS/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Drama/Ujane%20Mrittu.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3aa"
+    },
+    "id": 25,
+    "name": "ইন ব্যাবিলন",
+    "title": "ব্যাবিলনের অন্তরালে হত্যার কাহিনি",
+    "price": 0,
+    "category": "Drama",
+    "link": "https://drive.google.com/file/d/11uWPkUo4ufkdBFwSsWRGsJgIvYqKXyMt/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Drama/%E0%A6%87%E0%A6%A8%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%A8.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3ab"
+    },
+    "id": 26,
+    "name": "দেয়াল",
+    "title": "দেয়ালের অন্তরালে ছায়াময় ঘটনা",
+    "price": 0,
+    "category": "Drama",
+    "link": "https://drive.google.com/file/d/1VOKLwiUfGXpc2oUc6Ds4tH5fhMxea9Oz/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Drama/%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B2.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3ac"
+    },
+    "id": 27,
+    "name": "ব্লাইন্ডনেস",
+    "title": "অন্ধ চোখের চোখে দেখা যন্ত্রণা",
+    "price": 0,
+    "category": "Drama",
+    "link": "https://drive.google.com/file/d/15FiqmtqD8c9epn_TX3U0rvXclBG5pjcU/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/Drama/%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%A8%E0%A7%87%E0%A6%B8.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3ad"
+    },
+    "id": 28,
+    "name": "এক জেনারেলের নীরব সাক্ষ্য",
+    "title": "এক জেনারেলের নীরব সাক্ষী: সত্যের নিঃশব্দ প্রকাশ",
+    "price": 0,
+    "category": "History & Politics",
+    "link": "https://drive.google.com/file/d/137gJg9INyRUIxhnB1UAZSw3b6oadBJuG/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/Ek%20Generaler%20Nirab%20Shakhay.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3ae"
+    },
+    "id": 29,
+    "name": "Mahabharater Maharanye",
+    "title": "মহাভারতের মহারণ্যে: বীর যোদ্ধাদের কাহিনি",
+    "price": 0,
+    "category": "History & Politics",
+    "link": "https://drive.google.com/file/d/16nOzFqEvThfSFQ3GRmwIXvkfTme_IgEY/view?usp=sharing",
+    "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/Mahabharater%20Maharanye.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab3af"
+    },
+    "id": 30,
+    "name": "ওয়ার হর্স",
+    "title": "যুদ্ধের ঘোড়া: বন্ধুত্বের অপরাজিত বয়ান",
+    "price": 0,
+    "category": "History & Politics",
+    "link": "",
+    "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%20%E0%A6%B9%E0%A6%B0%E0%A7%8D%E0%A6%B8.jpg?raw=true"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449f05155c6e0ab398"
+    },
+    "id": 31,
+    "name": "Canvas of Dreams",
+    "title": "An artist's journey through love and loss",
+    "price": 150,
+    "category": "Romance",
+    "link": " ",
+    "image": "https://img.freepik.com/premium-photo/open-books_87394-7394.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab386"
+    },
+    "id": 32,
+    "name": "Mind Over Matter",
+    "title": "Explore the limits of human potential",
+    "price": 0,
+    "category": "Selfhelp",
+    "link": "https://eloquentjavascript.net/Eloquent_JavaScript.pdf",
+    "image": "https://media.istockphoto.com/id/495477978/photo/open-book.jpg?s=612x612&w=0&k=20&c=vwJ6__M7CVPdjkQFUv9j2pr7QJiQ9bWW_5jXjR9TcjY="
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab387"
+    },
+    "id": 1,
+    "name": "Pixels & Code",
+    "title": "A journey into modern programming",
+    "price": 0,
+    "category": "Technology",
+    "link": " ",
+    "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab388"
+    },
+    "id": 1,
+    "name": "Echoes of Silence",
+    "title": "Poems from the edge of solitude",
+    "price": 80,
+    "category": "Poetry",
+    "link": " ",
+    "image": "https://media.istockphoto.com/id/628925698/vector/pile-of-hardcover-books.jpg?s=612x612&w=0&k=20&c=UskxzCZAQ4LXrgMhgW3M8Q5jdtWFPZ8WxwosF6h6euI="
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab389"
+    },
+    "id": 1,
+    "name": "Lost in Dhaka",
+    "title": "A crime thriller through the streets of the city",
+    "price": 0,
+    "category": "Thriller",
+    "link": " ",
+    "image": "https://media.istockphoto.com/id/2060984408/photo/stack-of-colorful-books-education-background-back-to-school-book-hardback-colorful-books-on.jpg?s=612x612&w=0&k=20&c=S-a-AjcVaONddGxfcfbNckme8H7ujSllz-MjgmcKrVQ="
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38a"
+    },
+    "id": 1,
+    "name": "Math Magic",
+    "title": "Fun tricks and techniques for young learners",
+    "price": 0,
+    "category": "Education",
+    "link": " ",
+    "image": "https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3JtNjAzLWVsZW1lbnQtMTg2LnBuZw.png"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38b"
+    },
+    "id": 1,
+    "name": "Roots and Rivers",
+    "title": "Stories of culture, nature, and belonging",
+    "price": 0,
+    "category": "Fiction",
+    "link": " ",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwR_qwwP-PgM2uGa5crh8YvIhpV_yc7LNXA&s"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38c"
+    },
+    "id": 1,
+    "name": "The Final Launch",
+    "title": "A space engineer's last mission",
+    "price": 400,
+    "category": "ScienceFiction",
+    "link": " ",
+    "image": "https://img.freepik.com/premium-photo/colorful-books-collection-close-up-view_488220-50973.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38d"
+    },
+    "id": 1,
+    "name": "Startup Blueprint",
+    "title": "How to turn your ideas into a business",
+    "price": 0,
+    "category": "Business",
+    "link": " ",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIjeKUotG26oQpLaICNBx5T8p0XXfWfjwbNyzk3snAdxwjRT_gYr4OQPwUqF5CMHJ3O8I&usqp=CAU"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38e"
+    },
+    "id": 1,
+    "name": "BornoGolpo",
+    "title": "Alphabet stories for kids",
+    "price": 180,
+    "category": "Children",
+    "link": " ",
+    "image": "https://img.freepik.com/premium-photo/colorful-books-collection-close-up-view_488220-50973.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38f"
+    },
+    "id": 1,
+    "name": "The Mindful Minute",
+    "title": "Simple steps to daily mindfulness",
+    "price": 650,
+    "category": "SelfCatering",
+    "link": " ",
+    "image": "https://assets.blurb.com/pages/website-assets/lp-homepage/3_Tradebooks-922752db04177f3417c8505ff1970f9d88be19f966cff7ce4654bd85c5073ac3.png"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab390"
+    },
+    "id": 1,
+    "name": "Cyber Dust",
+    "title": "Uncover secrets in a post-digital world",
+    "price": 350,
+    "category": "Science Fiction",
+    "link": " ",
+    "image": "https://www.bookhaven.ie/web/image/product.product/219880/image_1024/%5BSHFICTION%5D%20Second%20Hand%20Fiction?unique=41af941"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab391"
+    },
+    "id": 1,
+    "name": "The Bengali Renaissance",
+    "title": "Lives and ideas that shaped Bengal’s history",
+    "price": 250,
+    "category": "History",
+    "link": " ",
+    "image": "https://s26162.pcdn.co/wp-content/uploads/sites/2/2022/08/Books.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab386"
+    },
+    "id": 32,
+    "name": "Mind Over Matter",
+    "title": "Explore the limits of human potential",
+    "price": 0,
+    "category": "Selfhelp",
+    "link": "https://eloquentjavascript.net/Eloquent_JavaScript.pdf",
+    "image": "https://media.istockphoto.com/id/495477978/photo/open-book.jpg?s=612x612&w=0&k=20&c=vwJ6__M7CVPdjkQFUv9j2pr7QJiQ9bWW_5jXjR9TcjY="
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab387"
+    },
+    "id": 1,
+    "name": "Pixels & Code",
+    "title": "A journey into modern programming",
+    "price": 0,
+    "category": "Technology",
+    "link": " ",
+    "image": "https://img.freepik.com/free-vector/books-stack-realistic_1284-4735.jpg?semt=ais_hybrid&w=740"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab388"
+    },
+    "id": 1,
+    "name": "Echoes of Silence",
+    "title": "Poems from the edge of solitude",
+    "price": 80,
+    "category": "Poetry",
+    "link": " ",
+    "image": "https://media.istockphoto.com/id/628925698/vector/pile-of-hardcover-books.jpg?s=612x612&w=0&k=20&c=UskxzCZAQ4LXrgMhgW3M8Q5jdtWFPZ8WxwosF6h6euI="
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab389"
+    },
+    "id": 1,
+    "name": "Lost in Dhaka",
+    "title": "A crime thriller through the streets of the city",
+    "price": 0,
+    "category": "Thriller",
+    "link": " ",
+    "image": "https://media.istockphoto.com/id/2060984408/photo/stack-of-colorful-books-education-background-back-to-school-book-hardback-colorful-books-on.jpg?s=612x612&w=0&k=20&c=S-a-AjcVaONddGxfcfbNckme8H7ujSllz-MjgmcKrVQ="
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38a"
+    },
+    "id": 1,
+    "name": "Math Magic",
+    "title": "Fun tricks and techniques for young learners",
+    "price": 0,
+    "category": "Education",
+    "link": " ",
+    "image": "https://images.rawpixel.com/image_png_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3JtNjAzLWVsZW1lbnQtMTg2LnBuZw.png"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38b"
+    },
+    "id": 1,
+    "name": "Roots and Rivers",
+    "title": "Stories of culture, nature, and belonging",
+    "price": 0,
+    "category": "Fiction",
+    "link": " ",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwR_qwwP-PgM2uGa5crh8YvIhpV_yc7LNXA&s"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38c"
+    },
+    "id": 1,
+    "name": "The Final Launch",
+    "title": "A space engineer's last mission",
+    "price": 400,
+    "category": "ScienceFiction",
+    "link": " ",
+    "image": "https://img.freepik.com/premium-photo/colorful-books-collection-close-up-view_488220-50973.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38d"
+    },
+    "id": 1,
+    "name": "Startup Blueprint",
+    "title": "How to turn your ideas into a business",
+    "price": 0,
+    "category": "Business",
+    "link": " ",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIjeKUotG26oQpLaICNBx5T8p0XXfWfjwbNyzk3snAdxwjRT_gYr4OQPwUqF5CMHJ3O8I&usqp=CAU"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38e"
+    },
+    "id": 1,
+    "name": "BornoGolpo",
+    "title": "Alphabet stories for kids",
+    "price": 180,
+    "category": "Children",
+    "link": " ",
+    "image": "https://img.freepik.com/premium-photo/colorful-books-collection-close-up-view_488220-50973.jpg"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab38f"
+    },
+    "id": 1,
+    "name": "The Mindful Minute",
+    "title": "Simple steps to daily mindfulness",
+    "price": 650,
+    "category": "SelfCatering",
+    "link": " ",
+    "image": "https://assets.blurb.com/pages/website-assets/lp-homepage/3_Tradebooks-922752db04177f3417c8505ff1970f9d88be19f966cff7ce4654bd85c5073ac3.png"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab390"
+    },
+    "id": 1,
+    "name": "Cyber Dust",
+    "title": "Uncover secrets in a post-digital world",
+    "price": 350,
+    "category": "Science Fiction",
+    "link": " ",
+    "image": "https://www.bookhaven.ie/web/image/product.product/219880/image_1024/%5BSHFICTION%5D%20Second%20Hand%20Fiction?unique=41af941"
+  },
+  {
+    "_id": {
+      "$oid": "6879d8449d05155c6e0ab391"
+    },
+    "id": 1,
+    "name": "The Bengali Renaissance",
+    "title": "Lives and ideas that shaped Bengal’s history",
+    "price": 250,
+    "category": "History",
+    "link": " ",
+    "image": "https://s26162.pcdn.co/wp-content/uploads/sites/2/2022/08/Books.jpg"
+  }
+]

@@ -1,0 +1,480 @@
+[{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab392"
+  },
+  "id": 1,
+  "name": "C++ Program..",
+  "title": "A Practical Guide for New Programmers",
+  "price": 0,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1uW2VFd8_k6pMByh7LFJENbBkFlSQPFAM/view?usp=sharing",
+  "image": "https://raw.githubusercontent.com/Bayezidemon/book/refs/heads/main/Academic/Beginning%20C%2B%2B%20Programming.webp"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab393"
+  },
+  "id": 2,
+  "name": "Cracking the ..",
+  "title": "The Complete Technical Interview Handbook",
+  "price": 320,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1dtHV0OLNNkAA-zAtynP3gJk7ajOFu1Bp/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Cracking%20the%20Coding%20Interview.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab394"
+  },
+  "id": 3,
+  "name": "Database Sys..",
+  "title": "Fundamentals of Modern Data Management",
+  "price": 0,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1s73OzQqGJnFcYvi0JYhXWkOhnuzZ9Lxe/view?usp=sharing",
+  "image": "https://raw.githubusercontent.com/Bayezidemon/book/refs/heads/main/Academic/Database%20System%20Concepts.webp"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab395"
+  },
+  "id": 4,
+  "name": "Fluent Python",
+  "title": "Mastering the Art of Python Programming",
+  "price": 280,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1EyBDSajcBhPJLiZr3x_9GD1ioDqMVzuQ/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Fluent%20Python.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab396"
+  },
+  "id": 5,
+  "name": "Fullstack React",
+  "title": "The Complete Guide to React and Beyond",
+  "price": 300,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1mL9i2Sj9dJXr2QQR-t7WiB_S2GE3RZJP/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Fullstack%20React.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab397"
+  },
+  "id": 6,
+  "name": "Introduction t..",
+  "title": "The Definitive Guide to Algorithmic Thinking",
+  "price": 0,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/11DkBil4_DSF5_meqyQYAx_BCDMGFpqXp/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Introduction%20to%20Algorithms.png?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab398"
+  },
+  "id": 7,
+  "name": "Java How to..",
+  "title": "Mastering Java Through Hands-On Learning",
+  "price": 280,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1PJ88GR4l6mGEmHVp4HwKj2YrwjfMudzQ/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Java%20How%20to%20Program.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab399"
+  },
+  "id": 8,
+  "name": "JavaScript f..",
+  "title": "Practical Skills for Real-World Development",
+  "price": 0,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1CA8VLCWQ2ZCxETPMHpePDupEwcTpHX1q/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/JavaScript%20from%20Beginner%20to%20Professional.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab39a"
+  },
+  "id": 9,
+  "name": "Learning Py..",
+  "title": "A Comprehensive Introduction to Python",
+  "price": 260,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/12w3gea-VK2q31ecDyVFEBGnRmQn-H2tc/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Learning%20Python.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab39b"
+  },
+  "id": 10,
+  "name": "Operating Sy..",
+  "title": "Principles, Concepts, and Practical Applications",
+  "price": 0,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1SPu1NA8JPzI7gPvhcM7ekkf6Z3RQDSDv/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Operating%20System.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab39c"
+  },
+  "id": 11,
+  "name": "Practical Ne..",
+  "title": "Building Modern Web Apps with React and Next.js",
+  "price": 0,
+  "category": "Academic",
+  "link": "https://drive.google.com/file/d/1nWARDjx_dIHVxyuVRU0FZaeeq7OZAZQr/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Academic/Practical%20Nextjs%2014.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab39d"
+  },
+  "id": 12,
+  "name": "মুনফ্লাওয়ার মার্ডার্স",
+  "title": "রহস্য, প্রতারণা এবং প্রতিশোধের গল্প",
+  "price": 120,
+  "category": "Adventure",
+  "link": "https://drive.google.com/file/d/1jTBjkQucPSPdhQCnWnMeBy42q0zW1M7E/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%20%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab39e"
+  },
+  "id": 13,
+  "name": "চাঁদের পাহাড়",
+  "title": "অজানার পথে শঙ্করের অভিযান",
+  "price": 200,
+  "category": "Adventure",
+  "link": "https://drive.google.com/file/d/1oBt8MP_pT6q-CR0bywy0TJdHEOcv98fp/view?usp=sharing",
+  "image": "https://raw.githubusercontent.com/Bayezidemon/book/refs/heads/main/Adventure/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A7%87%E0%A6%B0%20%E0%A6%AA%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A7%9C.webp"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab39f"
+  },
+  "id": 14,
+  "name": "গেম অব থ্রোনস.",
+  "title": "বরফ ও অগ্নির সঙ্গীত: গেম অব থ্রোনস (প্রথম খণ্ড)",
+  "price": 120,
+  "category": "Adventure",
+  "link": "https://drive.google.com/file/d/1nCLdmUPEuY_lFCcmW7T-vVIwsMBCwOIk/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%97%E0%A7%87%E0%A6%AE%20%E0%A6%85%E0%A6%AC%20%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%B8%20-%E0%A7%A7%E0%A6%AE%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a0"
+  },
+  "id": 15,
+  "name": "গেম অব থ্রোনস.",
+  "title": "বরফ ও অগ্নির সঙ্গীত: সংঘর্ষের নৃত্য (দ্বিতীয় খণ্ড)",
+  "price": 120,
+  "category": "Adventure",
+  "link": "https://drive.google.com/file/d/1HxyJj7SEB5cTYUblPAncjAPJFquztbfO/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%97%E0%A7%87%E0%A6%AE%20%E0%A6%85%E0%A6%AC%20%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%B8%20-%E0%A7%A8%E0%A7%9F%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a1"
+  },
+  "id": 16,
+  "name": "গেম অব থ্রোনস.",
+  "title": "বরফ ও অগ্নির সঙ্গীত: গেম অব থ্রোনস (শেষ খণ্ড)",
+  "price": 120,
+  "category": "Adventure",
+  "link": "https://drive.google.com/file/d/1uwSf2rGIhbGiefYiFFfW3h87O6TGqza-/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Adventure/%E0%A6%8F%20%E0%A6%97%E0%A7%87%E0%A6%AE%20%E0%A6%85%E0%A6%AC%20%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A6%B8%20%E2%80%93%20%E0%A6%B6%E0%A7%87%E0%A6%B7%20%E0%A6%96%E0%A6%A3%E0%A7%8D%E0%A6%A1.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a2"
+  },
+  "id": 17,
+  "name": "গোয়েন্দাপীঠ লালবাজার",
+  "title": "রহস্য ও তদন্ত: গোয়েন্দাপীঠ লালবাজার",
+  "price": 0,
+  "category": "Crime",
+  "link": "https://drive.google.com/file/d/1dEmxHMRiGPtDXUUcmXLbbSOetoz3UUaV/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Crime/Goyendapith%20Lalbazar.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a3"
+  },
+  "id": 18,
+  "name": "গুজরাট ফাইলস",
+  "title": "গুজরাট ফাইলস: এক অনুসন্ধানী প্রতিবেদনের অন্তরালে",
+  "price": 80,
+  "category": "Crime",
+  "link": "https://drive.google.com/file/d/1Lkpl5NaA-MvcDqQOWaSW92Sj4pQh9Tq9/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Crime/Gujarat%20Files.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a4"
+  },
+  "id": 19,
+  "name": "The Perfect Murder",
+  "title": "এক নিখুঁত হত্যার কাহিনি",
+  "price": 0,
+  "category": "Crime",
+  "link": "https://drive.google.com/file/d/1acApCbB-wlmzM2G7jIg0twvX1I3gu2P4/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Crime/The%20Perfect%20Murder.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a5"
+  },
+  "id": 20,
+  "name": "থ্রি ব্লাইন্ড মাইস",
+  "title": "অন্ধ ইঁদুরের শেষ রহস্যের অনুসন্ধান",
+  "price": 150,
+  "category": "Crime",
+  "link": "https://drive.google.com/file/d/1VQEPleo9hJShruvxrQ5vP3TcELOT68rK/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Crime/%E0%A6%A5%E0%A7%8D%E0%A6%B0%E0%A6%BF%20%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%AE%E0%A6%BE%E0%A6%87%E0%A6%B8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a6"
+  },
+  "id": 21,
+  "name": "দ্য ফোর্থ কে",
+  "title": "চতুর্থ অপরাধীর নেপথ্যের কাহিনি",
+  "price": 0,
+  "category": "Crime",
+  "link": "https://drive.google.com/file/d/15cTHn0YPUl-iaMbv1jpmlqveSII1vKiy/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Crime/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AB%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A5%20%E0%A6%95%E0%A7%87.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a7"
+  },
+  "id": 22,
+  "name": "Aj Chitrar Biye",
+  "title": "চিত্রার বিয়ের দিনকার গোপন কাহিনি",
+  "price": 0,
+  "category": "Drama",
+  "link": "https://drive.google.com/file/d/1ZPr6WG-DRdS_EluArE1JpseCE-RQPmJQ/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Drama/Aj%20Chitrar%20Biye.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a8"
+  },
+  "id": 23,
+  "name": "Sofed Durgo",
+  "title": "সাদা দুর্গে অদৃশ্য হত্যাকারী",
+  "price": 160,
+  "category": "Drama",
+  "link": "https://drive.google.com/file/d/1wLgdmHZwlIZXi9eAzUaz0XRUMN2bV8Ib/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Drama/Sofed%20Durgo.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3a9"
+  },
+  "id": 24,
+  "name": "উজানে মৃত্যু",
+  "title": "মৃত্যুর স্রোতে উজান অভিযান",
+  "price": 0,
+  "category": "Drama",
+  "link": "https://drive.google.com/file/d/1zj3zCy7qdmLQs5MuxVXOYNDm5pK-eplS/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Drama/Ujane%20Mrittu.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3aa"
+  },
+  "id": 25,
+  "name": "ইন ব্যাবিলন",
+  "title": "ব্যাবিলনের অন্তরালে হত্যার কাহিনি",
+  "price": 240,
+  "category": "Drama",
+  "link": "https://drive.google.com/file/d/11uWPkUo4ufkdBFwSsWRGsJgIvYqKXyMt/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Drama/%E0%A6%87%E0%A6%A8%20%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%A8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3ab"
+  },
+  "id": 26,
+  "name": "দেয়াল",
+  "title": "দেয়ালের অন্তরালে ছায়াময় ঘটনা",
+  "price": 0,
+  "category": "Drama",
+  "link": "https://drive.google.com/file/d/1VOKLwiUfGXpc2oUc6Ds4tH5fhMxea9Oz/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Drama/%E0%A6%A6%E0%A7%87%E0%A7%9F%E0%A6%BE%E0%A6%B2.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3ac"
+  },
+  "id": 27,
+  "name": "ব্লাইন্ডনেস",
+  "title": "অন্ধ চোখের চোখে দেখা যন্ত্রণা",
+  "price": 0,
+  "category": "Drama",
+  "link": "https://drive.google.com/file/d/15FiqmtqD8c9epn_TX3U0rvXclBG5pjcU/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Drama/%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%A8%E0%A7%87%E0%A6%B8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3ad"
+  },
+  "id": 28,
+  "name": "এক জেনারেলের.",
+  "title": "এক জেনারেলের নীরব সাক্ষী: সত্যের নিঃশব্দ প্রকাশ",
+  "price": 120,
+  "category": "History",
+  "link": "https://drive.google.com/file/d/137gJg9INyRUIxhnB1UAZSw3b6oadBJuG/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/Ek%20Generaler%20Nirab%20Shakhay.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3ae"
+  },
+  "id": 29,
+  "name": "Mahabharater..",
+  "title": "মহাভারতের মহারণ্যে: বীর যোদ্ধাদের কাহিনি",
+  "price": 0,
+  "category": "History",
+  "link": "https://drive.google.com/file/d/16nOzFqEvThfSFQ3GRmwIXvkfTme_IgEY/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/Mahabharater%20Maharanye.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab3af"
+  },
+  "id": 30,
+  "name": "ওয়ার হর্স",
+  "title": "যুদ্ধের ঘোড়া: বন্ধুত্বের অপরাজিত বয়ান",
+  "price": 0,
+  "category": "History",
+  "link": " https://drive.google.com/file/d/1fIKXSteMzTi7Lbl1ZErqRekQLDxhN6l8/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0%20%E0%A6%B9%E0%A6%B0%E0%A7%8D%E0%A6%B8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449f05155c6e0ab398"
+  },
+  "id": 31,
+  "name": "দ্য বুক অব ফ্যা..",
+  "title": "জ্ঞানকোষ: বইয়ের দ্বিতীয় খণ্ড",
+  "price": 180,
+  "category": "History",
+  "link": "https://drive.google.com/file/d/1oYLdfcMZfZuTeI4lIbnqhRcp8qxlmLVU/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AC%E0%A7%81%E0%A6%95%20%E0%A6%85%E0%A6%AC%20%E0%A6%AB%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B8%20%E2%80%93%20%E0%A7%A8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab386"
+  },
+  "id": 32,
+  "name": "দ্য বুক অব ফ্যা..",
+  "title": "জ্ঞানকোষ: বইয়ের প্রথম খণ্ড",
+  "price": 0,
+  "category": "History",
+  "link": "https://drive.google.com/file/d/1gtIzWU9UTvubTp8KbRhp7D9mGT41s0dm/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AC%E0%A7%81%E0%A6%95%20%E0%A6%85%E0%A6%AC%20%E0%A6%AB%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B8%20-%E0%A7%A7.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab387"
+  },
+  "id": 33,
+  "name": "দ্য লাস্ট মোগল",
+  "title": "শেষ মোগল: একটি সাম্রাজ্যের বিদায়",
+  "price": 220,
+  "category": "History ",
+  "link": " https://drive.google.com/file/d/1P4UJ4WwsFX0Mk4hfHqkclv8nTS-M5XpR/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%B2%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%20%E0%A6%AE%E0%A7%8B%E0%A6%97%E0%A6%B2.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab388"
+  },
+  "id": 34,
+  "name": "দ্য ভার্জিন অভ..",
+  "title": "সূর্যের কন্যা: এক অপারাজিত ঐতিহাসিক যাত্রা",
+  "price": 120,
+  "category": "History ",
+  "link": " https://drive.google.com/file/d/1g6q4MKPAYsXUWB2W23-d1fn9i8wrLuYc/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/History%20&%20Politics/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BF%E0%A6%A8%20%E0%A6%85%E0%A6%AD%20%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%B8%E0%A6%BE%E0%A6%A8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab389"
+  },
+  "id": 34,
+  "name": "ব্লাইন্ডনেস",
+  "title": "ব্লাইন্ডনেস: অন্ধকারে মানবতার পরীক্ষা",
+  "price": 220,
+  "category": "Novel",
+  "link": " https://drive.google.com/file/d/1R-yI7umTjAVsqjO7GVlLjTPKhnr1X1cx/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Novel/%E0%A6%AC%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%A8%E0%A7%87%E0%A6%B8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab38a"
+  },
+  "id": 35,
+  "name": "নূরজাহান",
+  "title": " ক্ষমতা, প্রেম ও সাম্রাজ্যের গল্প",
+  "price": 0,
+  "category": "Novel",
+  "link": " https://drive.google.com/file/d/1-Oj2yx3FHUb7mH1oSttrARbpqmtGpPyg/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Novel/%E0%A6%A8%E0%A7%82%E0%A6%B0%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%A8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab38b"
+  },
+  "id": 36,
+  "name": "দ্য নাইট ইন লিসবন",
+  "title": "যুদ্ধের ছায়ায় প্রেম ও পলায়ন",
+  "price": 180,
+  "category": "Novel",
+  "link": " https://drive.google.com/file/d/1ZFqX_RLBpVgZ1On4F5YLwU0o98zcdpwY/view?usp=sharing",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Novel/%E0%A6%A6%E0%A7%8D%E0%A6%AF%20%E0%A6%A8%E0%A6%BE%E0%A6%87%E0%A6%9F%20%E0%A6%87%E0%A6%A8%20%E0%A6%B2%E0%A6%BF%E0%A6%B8%E0%A6%AC%E0%A6%A8.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab38c"
+  },
+  "id": 37,
+  "name": "জিরো জিরো নাইন",
+  "title": "জিরো জিরো নাইন: ছায়ার আড়ালে ষড়যন্ত্র",
+  "price": 200,
+  "category": "Novel",
+  "link": "https://drive.google.com/file/d/1fpQ0UTeclaZnZwZQvh9uvKo3Wo9Sr0qn/view?usp=sharing ",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Novel/Zero%20Zero%20Nine.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab38d"
+  },
+  "id": 38,
+  "name": "ট্যাঙ্গো",
+  "title": "ট্যাঙ্গো: প্রেম ও বিশ্বাসঘাতকের নৃত্য",
+  "price": 0,
+  "category": "Novel",
+  "link": "https://drive.google.com/file/d/1jVagmmhiuq5VWzBqPWZNBDaeOmFpe5S1/view?usp=sharing ",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Novel/Tango.jpg?raw=true"
+},
+{
+  "_id": {
+    "$oid": "6879d8449d05155c6e0ab38e"
+  },
+  "id": 39,
+  "name": "সফেদ দুর্গ",
+  "title": "সফেদ দুর্গ: ক্ষমতা, প্রেম ও বিশ্বাসঘাতকতা",
+  "price": 180,
+  "category": "Novel",
+  "link": "https://drive.google.com/file/d/1GWObapg5YQ-yRw96u3ce1MGAJYbPlnx8/view?usp=sharing ",
+  "image": "https://github.com/Bayezidemon/book/blob/main/Novel/Sofed%20Durgo.jpg?raw=true"
+}]
