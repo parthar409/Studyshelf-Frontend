@@ -11,7 +11,7 @@ const teamMembers = [
     name: "Partha Sarathi Roy",
     role: "App Developer",
     img: "https://res.cloudinary.com/dzw3qwfpw/image/upload/v1768415235/partha_tpndvl.jpg",
-    linkedin: "https://www.linkedin.com/in/parthar409/",
+    linkedin: "https://www.linkedin.com/in/parthar409",
   },
 ];
 
