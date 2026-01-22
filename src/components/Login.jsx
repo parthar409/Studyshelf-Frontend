@@ -7,14 +7,13 @@ import { useAuth } from "../context/AuthProvider";
 
 function Login() {
   const navigate = useNavigate();
+  const [, setAuthUser] = useAuth();
 
   const {
     register,
     handleSubmit,
     formState: { errors },
   } = useForm();
-
-  const [, setAuthUser] = useAuth();
 
   const onSubmit = async (data) => {
     const userInfo = {
@@ -28,92 +27,105 @@ function Login() {
         userInfo
       );
 
-      if (res.data && res.data.user) {
+      if (res.data?.user) {
         toast.success("Logged in Successfully");
 
-        // close modal
         document.getElementById("my_modal_3")?.close();
 
-        // save auth state
         setAuthUser(res.data.user);
         localStorage.setItem("Users", JSON.stringify(res.data.user));
 
-        // redirect (NO reload)
         navigate("/");
       } else {
         toast.error("Login failed");
       }
     } catch (err) {
-      if (err.response?.data?.message) {
-        toast.error("Error: " + err.response.data.message);
-      } else {
-        toast.error("Server error. Please try again.");
-      }
-      console.error(err);
+      toast.error(err.response?.data?.message || "Server error");
     }
   };
 
   return (
     <dialog id="my_modal_3" className="modal">
-      <div className="modal-box">
-        <form onSubmit={handleSubmit(onSubmit)}>
-          {/* Close button */}
-          <button
-            type="button"
-            className="btn btn-sm btn-circle btn-ghost absolute right-2 top-2"
-            onClick={() => document.getElementById("my_modal_3")?.close()}
-          >
-            ×
-          </button>
+      <div className="modal-box max-w-2xl p-0 overflow-hidden">
 
-          <h3 className="font-bold text-lg">Login</h3>
+        {/* Close button */}
+        <button
+          type="button"
+          className="btn btn-sm btn-circle btn-ghost absolute right-3 top-3 z-10"
+          onClick={() => document.getElementById("my_modal_3")?.close()}
+        >
+          ✕
+        </button>
 
-          {/* Email */}
-          <div className="mt-4 space-y-2">
-            <span>Email</span>
-            <input
-              type="email"
-              placeholder="Enter your email"
-              className="w-80 px-3 py-1 border rounded-md outline-none"
-              {...register("email", { required: true })}
-            />
-            {errors.email && (
-              <span className="text-sm text-red-500">
-                This field is required
-              </span>
-            )}
+        <div className="grid grid-cols-1 lg:grid-cols-2">
+
+          {/* LEFT SIDE */}
+          <div className="hidden lg:flex flex-col justify-center bg-gradient-to-br from-purple-500 to-pink-500 text-white p-8">
+            <h2 className="text-3xl font-bold mb-3">Welcome Back 👋</h2>
+            <p className="opacity-90">
+              Login to continue exploring premium features.
+            </p>
           </div>
 
-          {/* Password */}
-          <div className="mt-4 space-y-2">
-            <span>Password</span>
-            <input
-              type="password"
-              placeholder="Enter your password"
-              className="w-80 px-3 py-1 border rounded-md outline-none"
-              {...register("password", { required: true })}
-            />
-            {errors.password && (
-              <span className="text-sm text-red-500">
-                This field is required
-              </span>
-            )}
-          </div>
-
-          {/* Actions */}
-          <div className="flex justify-around mt-6">
-            <button
-              type="submit"
-              className="bg-pink-500 text-white rounded-md px-3 py-1 hover:bg-pink-700 duration-200"
-            >
+          {/* RIGHT SIDE */}
+          <div className="p-8">
+            <h3 className="text-2xl font-bold mb-6 text-gray-800">
               Login
-            </button>
+            </h3>
 
-            <p>
-              Not registered?{" "}
+            <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
+
+              {/* Email */}
+              <div>
+                <label className="block text-sm font-medium mb-1">
+                  Email
+                </label>
+                <input
+                  type="email"
+                  placeholder="Enter your email"
+                  className="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-pink-400 outline-none"
+                  {...register("email", { required: true })}
+                />
+                {errors.email && (
+                  <p className="text-red-500 text-sm mt-1">
+                    Email is required
+                  </p>
+                )}
+              </div>
+
+              {/* Password */}
+              <div>
+                <label className="block text-sm font-medium mb-1">
+                  Password
+                </label>
+                <input
+                  type="password"
+                  placeholder="Enter your password"
+                  className="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-pink-400 outline-none"
+                  {...register("password", { required: true })}
+                />
+                {errors.password && (
+                  <p className="text-red-500 text-sm mt-1">
+                    Password is required
+                  </p>
+                )}
+              </div>
+
+              {/* Button */}
+              <button
+                type="submit"
+                className="w-full py-2 rounded-lg bg-gradient-to-r from-pink-500 to-purple-500 text-white font-semibold hover:opacity-90 transition"
+              >
+                Login
+              </button>
+            </form>
+
+            {/* Signup link */}
+            <p className="text-center text-sm mt-4">
+              Don’t have an account?{" "}
               <Link
                 to="/signup"
-                className="underline text-blue-500 cursor-pointer"
+                className="text-blue-500 underline"
                 onClick={() =>
                   document.getElementById("my_modal_3")?.close()
                 }
@@ -122,7 +134,7 @@ function Login() {
               </Link>
             </p>
           </div>
-        </form>
+        </div>
       </div>
     </dialog>
   );

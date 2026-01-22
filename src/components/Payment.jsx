@@ -10,10 +10,13 @@ const Payment = ({ item, onClose, onSuccess }) => {
   const [paymentError, setPaymentError] = useState("");
 
   const handlePaymentSubmit = async () => {
-    const isValid = /^[0-9]{11}$/.test(paymentNumber);
+    // ✅ Bangladeshi Bkash / Nagad number validation
+    const bdNumberRegex = /^(013|014|015|016|017|018|019)[0-9]{8}$/;
 
-    if (!isValid) {
-      setPaymentError("❌ Invalid number. Please enter a valid 11-digit number.");
+    if (!bdNumberRegex.test(paymentNumber)) {
+      setPaymentError(
+        "❌ Invalid number. Enter a valid Bangladeshi Bkash/Nagad number."
+      );
       return;
     }
 
@@ -32,11 +35,14 @@ const Payment = ({ item, onClose, onSuccess }) => {
         }
       );
 
-      if (res.data.success || res.data.alreadyPaid) {
+      if (res.data.success) {
         setPaymentError("");
+        alert("✅ Payment successful. You can now read the book.");
         onSuccess();
         onClose();
-        alert("✅ Payment successful. You can now read the book.");
+      } else if (res.data.alreadyPaid) {
+        alert("ℹ️ You have already purchased this book.");
+        onClose();
       }
     } catch (err) {
       console.error(err);
@@ -54,20 +60,24 @@ const Payment = ({ item, onClose, onSuccess }) => {
           &times;
         </button>
 
-        <h2 className="text-2xl font-bold text-center text-pink-600 dark:text-pink-400 mb-6">
+        <h2 className="text-2xl font-bold text-center text-pink-600 mb-6">
           Complete Your Purchase
         </h2>
 
-        <p className="mb-2 text-gray-700 dark:text-gray-300 text-sm">
-          Pay ৳{item.price} to <strong>01XXXXXXXXX</strong> via Bkash or Nagad
+        <p className="mb-2 text-gray-700 text-sm">
+          Pay ৳{item.price} via <strong>Bkash / Nagad</strong>
         </p>
 
         <input
           type="text"
           value={paymentNumber}
-          onChange={(e) => setPaymentNumber(e.target.value)}
-          placeholder="Enter your Bkash/Nagad number"
-          className="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-pink-400 dark:bg-slate-800 dark:border-slate-700 dark:text-white"
+          onChange={(e) => {
+            setPaymentNumber(e.target.value);
+            setPaymentError("");
+          }}
+          placeholder="01XXXXXXXXX"
+          maxLength={11}
+          className="w-full p-3 border rounded-lg focus:ring-2 focus:ring-pink-400"
         />
 
         {paymentError && (
@@ -76,7 +86,7 @@ const Payment = ({ item, onClose, onSuccess }) => {
 
         <button
           onClick={handlePaymentSubmit}
-          className="w-full mt-4 px-4 py-2 bg-pink-500 text-white rounded-full hover:bg-pink-600 transition"
+          className="w-full mt-4 px-4 py-2 bg-pink-500 text-white rounded-full hover:bg-pink-600"
         >
           Confirm Payment
         </button>
